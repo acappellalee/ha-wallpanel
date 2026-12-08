@@ -8,6 +8,10 @@ Most Home Assistant dashboards are either heavy JavaScript templates that
 struggle on old hardware, or closed panels that cannot be customized.
 This project aims to be light **and** fully customizable.
 
+**Core differentiator: made to be personally customized.** Every user can
+reshape the panel to their own taste — layout, tile size, icons, colors,
+backgrounds and pages — without editing code or YAML files.
+
 > Status: planning. Target release: early 2027, with a paid license for
 > full use and a free sample home, following the model of existing panel
 > apps — but open where they are closed.
@@ -17,8 +21,9 @@ This project aims to be light **and** fully customizable.
 - **Lightweight by design** — a small add-on on the Home Assistant host and
   a plain web panel; no heavy per-tile JavaScript templates.
 - **Korean UI** — full Korean language support from day one, alongside English.
-- **Free layout** — move, resize and restyle tiles; choose icons freely
-  instead of picking from a fixed set.
+- **Personal customization** — move, resize and restyle tiles; choose icons
+  freely instead of picking from a fixed set; make the panel look the way
+  *you* want, not the way the developer decided.
 - **Camera pages** — dedicate a whole page to CCTV cameras only.
 - **Themes** — change background and accent colors freely.
 - **Faces/pages** — multiple pages (home, cameras, rooms) with swipe
